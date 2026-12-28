@@ -76,7 +76,7 @@ variable "storage_autoscaling_max_gb" {
 }
 
 variable "storage_autoscaling_min_gb" {
-  description = "Max per-broker storage for autoscaling."
+  description = "Min per-broker storage for autoscaling."
   type        = number
   default     = 1
 }
